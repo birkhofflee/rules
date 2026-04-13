@@ -8,5 +8,8 @@ In the Surge configuration, refer to the [Ruleset](https://manual.nssurge.com/ru
 
 ```
 [Rule]
-RULE-SET,,Scholar,extended-matching
+RULE-SET,https://fastly.jsdelivr.net/gh/birkhofflee/rules@main/scholar.list,Scholar,extended-matching
 ```
+
+jsDelivr is used as a CDN to optimise access in China.
+
