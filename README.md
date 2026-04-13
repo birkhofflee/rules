@@ -13,3 +13,9 @@ RULE-SET,https://fastly.jsdelivr.net/gh/birkhofflee/rules@main/scholar.list,Scho
 
 jsDelivr is used as a CDN to optimise access in China.
 
+## Credits
+
+For more community-maintained rulesets, refer to:
+
+- https://github.com/dler-io/Rules
+- https://github.com/Sukkaw/Surge
